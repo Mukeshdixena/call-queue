@@ -1,0 +1,40 @@
+name: call_queue
+description: "Local Phone Calling Queue Android App (Phase 1)"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # State Management
+  provider: ^6.1.2
+  # Local SQLite Database
+  sqflite: ^2.3.3+1
+  path: ^1.9.0
+  path_provider: ^2.1.3
+  # File picking & parsing
+  file_picker: ^8.0.0+1
+  csv: ^6.0.0
+  excel: ^4.0.3
+  # Phone Dialer Intent
+  url_launcher: ^6.3.0
+  # Export & Sharing
+  share_plus: ^9.0.0
+  # Date formatting & internationalization
+  intl: ^0.19.0
+  # UUID for unique IDs
+  uuid: ^4.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/samples/
